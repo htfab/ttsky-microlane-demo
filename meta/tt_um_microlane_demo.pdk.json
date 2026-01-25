@@ -1,0 +1,7 @@
+{
+  "FLOW_NAME": "microlane",
+  "FLOW_VERSION": "0.0.1",
+  "PDK": "sky130A",
+  "PDK_SOURCE": "open_pdks",
+  "PDK_VERSION": "54435919abffb937387ec956209f9cf5fd2dfbee"
+}
