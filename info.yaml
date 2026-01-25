@@ -2,7 +2,7 @@ project:
   title:        "microlane demo project"
   author:       "htfab"
   discord:      "h.tamas"
-  description:  "scrolls a message on the 7-segment display"
+  description:  "Scrolls a message on the 7-segment display. Hardened using microlane."
   language:     "Verilog"
   clock_hz:     5
 
